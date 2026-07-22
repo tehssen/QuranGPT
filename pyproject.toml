@@ -1,0 +1,13 @@
+[project]
+name = "qurangpt"
+version = "0.1.0"
+description = "QuranGPT - AI-powered Islamic Guidance Assistant built with Chainlit, OpenAI Agents SDK, Gemini 2.0 Flash, and Tavily Search."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chainlit>=2.5.5",
+    "openai-agents>=0.0.17",
+    "tavily-python>=0.7.3",
+    "python-dotenv>=1.0.1",
+]
+
